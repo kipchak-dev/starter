@@ -354,16 +354,16 @@
         },
         {
             "name": "kipchak/driver-mcp",
-            "version": "1.3",
+            "version": "1.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/driver-mcp.git",
-                "reference": "a3b0e99f46726f1f6d59a1a3b04f37a6279d12ce"
+                "reference": "a710f2b451ab5941baf5c2d29c606700c8334e4f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/driver-mcp/zipball/a3b0e99f46726f1f6d59a1a3b04f37a6279d12ce",
-                "reference": "a3b0e99f46726f1f6d59a1a3b04f37a6279d12ce",
+                "url": "https://api.github.com/repos/kipchak-dev/driver-mcp/zipball/a710f2b451ab5941baf5c2d29c606700c8334e4f",
+                "reference": "a710f2b451ab5941baf5c2d29c606700c8334e4f",
                 "shasum": ""
             },
             "require": {
@@ -425,10 +425,10 @@
                 "tools"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/driver-mcp/tree/1.3"
+                "source": "https://github.com/kipchak-dev/driver-mcp/tree/1.4"
             },
-            "time": "2026-11-24T03:25:40+00:00",
-            "published-time": "2026-11-24T03:29:52+00:00"
+            "time": "2026-11-30T03:44:10+00:00",
+            "published-time": "2026-11-30T03:46:51+00:00"
         },
         {
             "name": "kipchak/middleware-error",
