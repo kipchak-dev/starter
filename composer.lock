@@ -197,16 +197,16 @@
         },
         {
             "name": "kipchak/core",
-            "version": "3.28",
+            "version": "3.29",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/core.git",
-                "reference": "76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba"
+                "reference": "f24c0107a4137768a0dca725f2949797642eb3c8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/core/zipball/76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba",
-                "reference": "76252e95c03306a7d3e6d0f45cc9f7e21bfed2ba",
+                "url": "https://api.github.com/repos/kipchak-dev/core/zipball/f24c0107a4137768a0dca725f2949797642eb3c8",
+                "reference": "f24c0107a4137768a0dca725f2949797642eb3c8",
                 "shasum": ""
             },
             "require": {
@@ -237,23 +237,23 @@
                 "microservices"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/core/tree/3.28"
+                "source": "https://github.com/kipchak-dev/core/tree/3.29"
             },
-            "time": "2026-12-22T03:01:43+00:00",
-            "published-time": "2026-12-22T03:02:53+00:00"
+            "time": "2026-12-29T03:01:47+00:00",
+            "published-time": "2026-12-29T03:02:46+00:00"
         },
         {
             "name": "kipchak/driver-config",
-            "version": "1.41",
+            "version": "1.42",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/driver-config.git",
-                "reference": "0a8a85fe8cfc1db8e737c42b759edca8a36efdbc"
+                "reference": "f0180341f00846215b5779d9da5a0cfca8dbf68c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/driver-config/zipball/0a8a85fe8cfc1db8e737c42b759edca8a36efdbc",
-                "reference": "0a8a85fe8cfc1db8e737c42b759edca8a36efdbc",
+                "url": "https://api.github.com/repos/kipchak-dev/driver-config/zipball/f0180341f00846215b5779d9da5a0cfca8dbf68c",
+                "reference": "f0180341f00846215b5779d9da5a0cfca8dbf68c",
                 "shasum": ""
             },
             "require": {
@@ -290,23 +290,23 @@
                 "microservices"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/driver-config/tree/1.41"
+                "source": "https://github.com/kipchak-dev/driver-config/tree/1.42"
             },
-            "time": "2026-12-22T03:03:38+00:00",
-            "published-time": "2026-12-22T03:04:35+00:00"
+            "time": "2026-12-29T03:03:34+00:00",
+            "published-time": "2026-12-29T03:04:56+00:00"
         },
         {
             "name": "kipchak/driver-logger",
-            "version": "1.46",
+            "version": "1.47",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/driver-logger.git",
-                "reference": "370de526a894003bbe9ed288e2a99ae1d0ce6721"
+                "reference": "28f549794ead5be204f51ebb524967f11da5df83"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/driver-logger/zipball/370de526a894003bbe9ed288e2a99ae1d0ce6721",
-                "reference": "370de526a894003bbe9ed288e2a99ae1d0ce6721",
+                "url": "https://api.github.com/repos/kipchak-dev/driver-logger/zipball/28f549794ead5be204f51ebb524967f11da5df83",
+                "reference": "28f549794ead5be204f51ebb524967f11da5df83",
                 "shasum": ""
             },
             "require": {
@@ -347,23 +347,23 @@
                 "microservices"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/driver-logger/tree/1.46"
+                "source": "https://github.com/kipchak-dev/driver-logger/tree/1.47"
             },
-            "time": "2026-12-22T03:05:41+00:00",
-            "published-time": "2026-12-22T03:08:11+00:00"
+            "time": "2026-12-29T03:06:24+00:00",
+            "published-time": "2026-12-29T03:09:53+00:00"
         },
         {
             "name": "kipchak/driver-mcp",
-            "version": "1.6",
+            "version": "1.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/driver-mcp.git",
-                "reference": "7bcde1f15c4a6e64a83e72c1a280671bf5b0e933"
+                "reference": "13d8c17ce19a4fb8cda1bf493e825cd98a2e0536"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/driver-mcp/zipball/7bcde1f15c4a6e64a83e72c1a280671bf5b0e933",
-                "reference": "7bcde1f15c4a6e64a83e72c1a280671bf5b0e933",
+                "url": "https://api.github.com/repos/kipchak-dev/driver-mcp/zipball/13d8c17ce19a4fb8cda1bf493e825cd98a2e0536",
+                "reference": "13d8c17ce19a4fb8cda1bf493e825cd98a2e0536",
                 "shasum": ""
             },
             "require": {
@@ -425,23 +425,23 @@
                 "tools"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/driver-mcp/tree/1.6"
+                "source": "https://github.com/kipchak-dev/driver-mcp/tree/1.7"
             },
-            "time": "2026-12-15T03:24:20+00:00",
-            "published-time": "2026-12-15T03:27:46+00:00"
+            "time": "2026-12-22T03:24:14+00:00",
+            "published-time": "2026-12-22T03:26:35+00:00"
         },
         {
             "name": "kipchak/middleware-error",
-            "version": "1.43",
+            "version": "1.44",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/middleware-error.git",
-                "reference": "f25e50c5ad7fc2bdcb20e2c2059e221d0ceadc4f"
+                "reference": "929ffd72c59b03de38b2ca2dfc77323bf4ff05b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/middleware-error/zipball/f25e50c5ad7fc2bdcb20e2c2059e221d0ceadc4f",
-                "reference": "f25e50c5ad7fc2bdcb20e2c2059e221d0ceadc4f",
+                "url": "https://api.github.com/repos/kipchak-dev/middleware-error/zipball/929ffd72c59b03de38b2ca2dfc77323bf4ff05b3",
+                "reference": "929ffd72c59b03de38b2ca2dfc77323bf4ff05b3",
                 "shasum": ""
             },
             "require": {
@@ -484,10 +484,10 @@
                 "microservices"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/middleware-error/tree/1.43"
+                "source": "https://github.com/kipchak-dev/middleware-error/tree/1.44"
             },
-            "time": "2026-12-22T03:12:17+00:00",
-            "published-time": "2026-12-22T03:19:17+00:00"
+            "time": "2026-12-29T03:13:25+00:00",
+            "published-time": "2026-12-29T03:19:56+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -1181,20 +1181,20 @@
         },
         {
             "name": "php-http/discovery",
-            "version": "1.21.0",
+            "version": "1.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/discovery.git",
-                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
+                "reference": "8fdd81fe05de32d28b33391771124a6080f6b8ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
-                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
+                "url": "https://api.github.com/repos/php-http/discovery/zipball/8fdd81fe05de32d28b33391771124a6080f6b8ce",
+                "reference": "8fdd81fe05de32d28b33391771124a6080f6b8ce",
                 "shasum": ""
             },
             "require": {
-                "composer-plugin-api": "^1.0|^2.0",
+                "composer-plugin-api": "^1.0 || ^2.2",
                 "php": "^7.1 || ^8.0"
             },
             "conflict": {
@@ -1209,11 +1209,9 @@
                 "psr/http-message-implementation": "*"
             },
             "require-dev": {
-                "composer/composer": "^1.0.2|^2.0",
+                "composer/composer": "^2.2.27",
                 "php-http/httplug": "^1.0 || ^2.0",
                 "php-http/message-factory": "^1.0",
-                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3 || ^8.0",
-                "sebastian/comparator": "^3.0.5 || ^4.0.8",
                 "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1 || ^8.0"
             },
             "type": "composer-plugin",
@@ -1253,10 +1251,10 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/discovery/issues",
-                "source": "https://github.com/php-http/discovery/tree/1.21.0"
+                "source": "https://github.com/php-http/discovery/tree/1.22.0"
             },
-            "time": "2026-11-29T13:21:59+00:00",
-            "published-time": "2026-11-29T13:22:22+00:00"
+            "time": "2026-12-22T15:19:57+00:00",
+            "published-time": "2026-12-22T15:21:17+00:00"
         },
         {
             "name": "phpdocumentor/reflection-common",
@@ -1385,16 +1383,16 @@
         },
         {
             "name": "phpdocumentor/type-resolver",
-            "version": "2.1.0",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpDocumentor/TypeResolver.git",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/dbe2133bb23e2e33a6834f4ed417f24a1b167769",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769",
+                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
                 "shasum": ""
             },
             "require": {
@@ -1437,10 +1435,10 @@
             "description": "A PSR-5 based resolver of Class names, Types and Structural Element Names",
             "support": {
                 "issues": "https://github.com/phpDocumentor/TypeResolver/issues",
-                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.0"
+                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.1"
             },
-            "time": "2026-09-27T19:32:54+00:00",
-            "published-time": "2026-09-28T18:39:55+00:00"
+            "time": "2026-12-26T11:57:00+00:00",
+            "published-time": "2026-12-26T11:58:31+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
@@ -3490,16 +3488,16 @@
         },
         {
             "name": "zircote/swagger-php",
-            "version": "6.20.4",
+            "version": "6.20.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zircote/swagger-php.git",
-                "reference": "52063c0fbcc4067c037c05c85378f0b954d099aa"
+                "reference": "cbd9d7b5d3d6cd83239ecddde103052842a2ccfb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zircote/swagger-php/zipball/52063c0fbcc4067c037c05c85378f0b954d099aa",
-                "reference": "52063c0fbcc4067c037c05c85378f0b954d099aa",
+                "url": "https://api.github.com/repos/zircote/swagger-php/zipball/cbd9d7b5d3d6cd83239ecddde103052842a2ccfb",
+                "reference": "cbd9d7b5d3d6cd83239ecddde103052842a2ccfb",
                 "shasum": ""
             },
             "require": {
@@ -3571,7 +3569,7 @@
             ],
             "support": {
                 "issues": "https://github.com/zircote/swagger-php/issues",
-                "source": "https://github.com/zircote/swagger-php/tree/6.20.4"
+                "source": "https://github.com/zircote/swagger-php/tree/6.20.5"
             },
             "funding": [
                 {
@@ -3579,23 +3577,23 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-11T21:52:50+00:00",
-            "published-time": "2026-11-11T21:56:14+00:00"
+            "time": "2026-12-29T00:52:50+00:00",
+            "published-time": "2026-12-29T00:55:09+00:00"
         }
     ],
     "packages-dev": [
         {
             "name": "kipchak/cli",
-            "version": "1.13",
+            "version": "1.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kipchak-dev/cli.git",
-                "reference": "7293f7d6cb2a228909eab04bf0026dfe6ebf80ec"
+                "reference": "7c4ee8c8a07c1e0f0663b0e5cdfa23e0cb2c92e1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kipchak-dev/cli/zipball/7293f7d6cb2a228909eab04bf0026dfe6ebf80ec",
-                "reference": "7293f7d6cb2a228909eab04bf0026dfe6ebf80ec",
+                "url": "https://api.github.com/repos/kipchak-dev/cli/zipball/7c4ee8c8a07c1e0f0663b0e5cdfa23e0cb2c92e1",
+                "reference": "7c4ee8c8a07c1e0f0663b0e5cdfa23e0cb2c92e1",
                 "shasum": ""
             },
             "require": {
@@ -3637,10 +3635,10 @@
                 "scaffolding"
             ],
             "support": {
-                "source": "https://github.com/kipchak-dev/cli/tree/1.13"
+                "source": "https://github.com/kipchak-dev/cli/tree/1.14"
             },
-            "time": "2026-12-22T03:01:46+00:00",
-            "published-time": "2026-12-22T03:02:34+00:00"
+            "time": "2026-12-29T03:01:49+00:00",
+            "published-time": "2026-12-29T03:02:35+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -3764,16 +3762,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "12.5.10",
+            "version": "12.5.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "4eb46f07d1bb05e3823d75f901a43ba003a3d21e"
+                "reference": "b83888e09c19a07c454d8f704e065b5e86c36d4c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/4eb46f07d1bb05e3823d75f901a43ba003a3d21e",
-                "reference": "4eb46f07d1bb05e3823d75f901a43ba003a3d21e",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/b83888e09c19a07c454d8f704e065b5e86c36d4c",
+                "reference": "b83888e09c19a07c454d8f704e065b5e86c36d4c",
                 "shasum": ""
             },
             "require": {
@@ -3790,7 +3788,7 @@
                 "theseer/tokenizer": "^2.0.1"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.48"
+                "phpunit/phpunit": "^12.5.50"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -3828,7 +3826,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/12.5.10"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/12.5.11"
             },
             "funding": [
                 {
@@ -3844,8 +3842,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-16T08:45:55+00:00",
-            "published-time": "2026-12-16T08:50:19+00:00"
+            "time": "2026-12-25T08:18:06+00:00",
+            "published-time": "2026-12-25T08:19:48+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
@@ -4122,16 +4120,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "12.5.50",
+            "version": "12.5.51",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "f8fe9769e32df4a357c7c70a97c79907f41177b4"
+                "reference": "3f21adba3b275ccacd54111ec1e6137d73b7761d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/f8fe9769e32df4a357c7c70a97c79907f41177b4",
-                "reference": "f8fe9769e32df4a357c7c70a97c79907f41177b4",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/3f21adba3b275ccacd54111ec1e6137d73b7761d",
+                "reference": "3f21adba3b275ccacd54111ec1e6137d73b7761d",
                 "shasum": ""
             },
             "require": {
@@ -4144,17 +4142,17 @@
                 "phar-io/manifest": "^2.0.4",
                 "phar-io/version": "^3.2.1",
                 "php": ">=8.3",
-                "phpunit/php-code-coverage": "^12.5.10",
+                "phpunit/php-code-coverage": "^12.5.11",
                 "phpunit/php-file-iterator": "^6.0.2",
                 "phpunit/php-invoker": "^6.0.0",
                 "phpunit/php-text-template": "^5.0.1",
                 "phpunit/php-timer": "^8.0.0",
                 "sebastian/cli-parser": "^4.2.1",
                 "sebastian/comparator": "^7.1.9",
-                "sebastian/diff": "^7.0.1",
+                "sebastian/diff": "^7.0.2",
                 "sebastian/environment": "^8.1.2",
                 "sebastian/exporter": "^7.0.3",
-                "sebastian/global-state": "^8.0.3",
+                "sebastian/global-state": "^8.0.5",
                 "sebastian/object-enumerator": "^7.0.0",
                 "sebastian/recursion-context": "^7.0.1",
                 "sebastian/type": "^6.0.4",
@@ -4199,7 +4197,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.50"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/12.5.51"
             },
             "funding": [
                 {
@@ -4207,8 +4205,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-16T08:54:14+00:00",
-            "published-time": "2026-12-16T08:57:12+00:00"
+            "time": "2026-12-25T13:18:43+00:00",
+            "published-time": "2026-12-25T13:20:56+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -4682,16 +4680,16 @@
         },
         {
             "name": "sebastian/global-state",
-            "version": "8.0.3",
+            "version": "8.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/global-state.git",
-                "reference": "b164d3274d6537ab462591c5755f76a8f5b1aae9"
+                "reference": "0a382ece2a977cf1b5a8af3751acc4f8aeb829fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/b164d3274d6537ab462591c5755f76a8f5b1aae9",
-                "reference": "b164d3274d6537ab462591c5755f76a8f5b1aae9",
+                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/0a382ece2a977cf1b5a8af3751acc4f8aeb829fb",
+                "reference": "0a382ece2a977cf1b5a8af3751acc4f8aeb829fb",
                 "shasum": ""
             },
             "require": {
@@ -4701,7 +4699,7 @@
             },
             "require-dev": {
                 "ext-dom": "*",
-                "phpunit/phpunit": "^12.5.28"
+                "phpunit/phpunit": "^12.5.50"
             },
             "type": "library",
             "extra": {
@@ -4732,7 +4730,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/global-state/issues",
                 "security": "https://github.com/sebastianbergmann/global-state/security/policy",
-                "source": "https://github.com/sebastianbergmann/global-state/tree/8.0.3"
+                "source": "https://github.com/sebastianbergmann/global-state/tree/8.0.5"
             },
             "funding": [
                 {
@@ -4746,14 +4744,10 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/global-state",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-06-01T15:10:33+00:00",
-            "published-time": "2026-06-01T15:20:45+00:00"
+            "time": "2026-12-25T11:12:00+00:00",
+            "published-time": "2026-12-25T11:13:00+00:00"
         },
         {
             "name": "sebastian/lines-of-code",
